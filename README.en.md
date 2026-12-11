@@ -6,6 +6,7 @@
 >
 > | Date | Progress |
 > | --- | --- |
+> | 2026-12-12 | **Align with D850-QEMU's current progress**: D850 is at T-Kernel stage-2/heap fixture/allocator blocker, and its assisted GUI cold calls proved "no T-Kernel checkpoint, no framebuffer"; D750 pauses GUI task-entry cold calls and moves to **log/console + T-Kernel/allocator**. See [docs/d850-alignment.en.md](docs/d850-alignment.en.md) |
 > | 2026-11-25 | **Direction change: reference z30-qemu; pause natural boot and switch to context-provided GUI startup**: found TFTSERV/TFTBACK/HDMSERV/APPMENU task entries and dumped an 8 MiB flash context; direct calls show TFTSERV returns cleanly while TFTBACK/APPMENU/HDMSERV lose SP — the next context needed is T-Kernel task/global state, not more Display MMIO guesses. See [docs/gui-context.en.md](docs/gui-context.en.md) |
 > | 2026-11-24 | **A-core boot-chain progress**: fixed the layout to `0x90020000`/reset `0x9027D524`, added the `0xB8000000` IRAM and A2/A120/A161/A300 stubs; real reset → MMU tables → `0x1000E200` next-stage image → `svc #5`/A300 service loop. Still no console/GUI; see [docs/acore-boot.en.md](docs/acore-boot.en.md) |
 > | 2026-11-23 | **M-core run + v0.2.9 prep**: added `nikon-d750-mcore` (Cortex-M4); confirmed a1010 is BE8 Firmware A; from reset `0xC20D` it reaches the `0x440CE000` pin/clock block, writes `STIR=0x8F`, then idles at `0xC04A` — **0 exceptions, 0 UART**. See [docs/mcore.en.md](docs/mcore.en.md) |
@@ -63,11 +64,11 @@ The goal is not to simulate the entire camera, but to answer four questions sequ
 
 Currently **completed and verified**:
 
-> **Latest (2026-11-25)**: direction changed to **host-assisted GUI context
-> startup**; natural boot is paused. Following z30-qemu, locate GUI/Display
-> functions, supply context from the host, then call original rendering. See
-> [docs/gui-context.en.md](docs/gui-context.en.md); earlier A-core/M-core results
-> remain context sources (A-core to `0x1000E200`/SVC loop, M-core to idle).
+> **Latest (2026-12-12)**: aligned with D850-QEMU's current progress — D850 is
+> at the T-Kernel stage-2/heap allocator blocker, and its assisted GUI cold
+> calls proved "no T-Kernel task checkpoint, no framebuffer". D750 pauses GUI
+> task-entry cold calls and moves to **log/console + T-Kernel/allocator**. See
+> [docs/d850-alignment.en.md](docs/d850-alignment.en.md).
 
 | Item | Status |
 | --- | --- |
@@ -370,7 +371,7 @@ At module file `0x25D7FC`, literal `0x90020000` (MMU page table target), near `0
 │   └── ...                     Other firmware analysis artifacts already in repo (see below)
 ├── binary/                     COPYING + notes (binary published via GitHub Release)
 ├── evidence/                   M0 / M1 / GDB / LCD / boot-scan run evidence
-├── docs/                       findings / m1-boot-chain / mcore / acore-boot / gui-context / architecture / validation / build / gui-cmos (+ .en.md)
+├── docs/                       findings / m1-boot-chain / mcore / acore-boot / gui-context / d850-alignment / architecture / validation / build / gui-cmos (+ .en.md)
 ├── SUMMARY.md / SUMMARY.en.md  QEMU prototype overview
 ├── CONTRIBUTING.md / .en.md    Legal and contribution boundaries
 ├── README.md / README.en.md    This document and its Chinese original

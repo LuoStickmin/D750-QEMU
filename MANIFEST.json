@@ -1,7 +1,7 @@
 {
   "product": "D750-QEMU",
   "description": "Nikon D750 research: QEMU 11.1.0 validation prototype, host tools, evidence",
-  "generated": "2026-11-25T22:27:47+08:00",
+  "generated": "2026-12-12T07:44:36+08:00",
   "qemu_version": "11.1.0",
   "binary": {
     "path": "binary/qemu-system-arm",
@@ -114,8 +114,8 @@
     },
     {
       "path": ".gitignore",
-      "size": 302,
-      "sha256": "15a36055baaaa5eb86aa02dbf6d953ba80bd571eec0cd3bddc5da25da620ab39"
+      "size": 335,
+      "sha256": "e94fb52195a639a7ddd3f188fae939c7c3cec025ebac5c1df40310aeb70cacaa"
     },
     {
       "path": "analysis/d750-0115.json",
@@ -173,9 +173,14 @@
       "sha256": "bb680f60cfcc438e4165cf2fe95c60bb2cfcfcea2259c59906f0962d6ffdb290"
     },
     {
+      "path": "build/b1010_loader.bin",
+      "size": 20324448,
+      "sha256": "bd8031689879a1c0b1a3dd47ef8ec2104696ac607ec524fdb54e8b6a8c411580"
+    },
+    {
       "path": "CHANGELOG.md",
-      "size": 19618,
-      "sha256": "452ac8815916dc81c084b8246f83c75436ef3191f4b70a9d119d86c86b0b4ae8"
+      "size": 20305,
+      "sha256": "c1fdbea84a1c787324da1d20ef2ef07bb9c41e7865c097f7ef736a8d93351c8f"
     },
     {
       "path": "CONTRIBUTING.en.md",
@@ -186,6 +191,31 @@
       "path": "CONTRIBUTING.md",
       "size": 4640,
       "sha256": "d0d9fe8f3141c450fc2d7cbd472db86255d7680416b4709ae5d96280b789c0e1"
+    },
+    {
+      "path": "dist/D750_FENESTRA_LOADER/CORE.WLM",
+      "size": 68,
+      "sha256": "0f97981cf45ac35391a39c1adf52b08b113ad1c144693834be9dda753e908f5f"
+    },
+    {
+      "path": "dist/D750_FENESTRA_LOADER/D750_0115.fenestra_loader.bin",
+      "size": 21552187,
+      "sha256": "574a90e2fd6196a37b892d276e959fcc22cf00b2ac33289f7189e08c3c16f672"
+    },
+    {
+      "path": "dist/D750_FENESTRA_LOADER/README.txt",
+      "size": 851,
+      "sha256": "bddddad1f19dc3efa3a5b7e01526181ccde4224f791960231abd8135e94f5369"
+    },
+    {
+      "path": "dist/D750_FENESTRA_LOADER.zip",
+      "size": 21498035,
+      "sha256": "6a29637b6349c4dc5e59ebfc4c5ffd041aaf3c60b659de7db8ac12e3facdcef1"
+    },
+    {
+      "path": "dist/SHA256SUMS.txt",
+      "size": 263,
+      "sha256": "300849577394d5e827a90aad56146be3f9d4762049298936410aa86c142858f7"
     },
     {
       "path": "docs/acore-boot.en.md",
@@ -218,6 +248,16 @@
       "sha256": "4717f4c9d9afce8b2184c720d2cc27db4e77e30827f31e52d7e8863e91f44725"
     },
     {
+      "path": "docs/d850-alignment.en.md",
+      "size": 3161,
+      "sha256": "05e2eeac1f8b428be20af7d249f13823d42eb97b9c3c8b6e3c394255485c2e30"
+    },
+    {
+      "path": "docs/d850-alignment.md",
+      "size": 3168,
+      "sha256": "83a73c15ca7bff5fb6c4c5c8c8cb9f582aaf277c45fe1b468d4dde30ca12c348"
+    },
+    {
       "path": "docs/findings.en.md",
       "size": 18055,
       "sha256": "94001e0398852cdf65ca35af3e830871ccde93802b160f3fadd68bde6fdf0010"
@@ -248,6 +288,16 @@
       "sha256": "521ec163bec168ec87947ebefbf6551df9f13f36ae524ecf9cf99f1190dbdc90"
     },
     {
+      "path": "docs/HYPOTHESES.md",
+      "size": 4365,
+      "sha256": "f8d8b2a3174f222ac785ebd602caed141249aae7cc77dd2321da2accf6f6d2ba"
+    },
+    {
+      "path": "docs/LOADER-IMAGE.md",
+      "size": 2898,
+      "sha256": "2b42572a7c35c8b2eadc1ed7e944ee1592d29ccf1374f48de0f02896fd957408"
+    },
+    {
       "path": "docs/m1-boot-chain.en.md",
       "size": 11045,
       "sha256": "6ba31b7da992388e0e8212abebfc18a66f8c6305355ab04c23e0516edcf666bc"
@@ -276,6 +326,11 @@
       "path": "docs/mcore.md",
       "size": 7124,
       "sha256": "7e2688723fc1f7790c1b6773d1f8742504af5712d27911c1932ed8cd785ec51d"
+    },
+    {
+      "path": "docs/MOUNT-EMULATION.md",
+      "size": 2051,
+      "sha256": "47bc5d15714f68d3162aa245aba3dc14c952caa5336fa01a4017752b319ce30d"
     },
     {
       "path": "docs/validation.en.md",
@@ -346,6 +401,11 @@
       "path": "evidence/boot-scan.txt",
       "size": 910,
       "sha256": "f185551c8e3b95c73eecf50697296230fc50ca3bca75a6b3dca9f64b4c0f63bc"
+    },
+    {
+      "path": "evidence/cave_scan_d750.md",
+      "size": 586,
+      "sha256": "c8de05b9ce1333326d8828ca69ef0658c089deba9e05a0793e02f088330bce34"
     },
     {
       "path": "evidence/gui-context/0x900253a3.qemu.log",
@@ -423,6 +483,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "evidence/loader_test.json",
+      "size": 514,
+      "sha256": "a65c04e53ad828c7bb67f4f6c723c4e4c5276a046989ad597a73d8ae6d2f716f"
+    },
+    {
       "path": "evidence/m0/command.json",
       "size": 509,
       "sha256": "d1fbadf1827cf091795426ca93045c733186a22c30d15c38921be60f721f4f7b"
@@ -459,6 +524,46 @@
     },
     {
       "path": "evidence/m0-gdb/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/m0_loader_strict/command.json",
+      "size": 783,
+      "sha256": "3abfdf8a57d87318d77fa159c8b2d3272295b76544d56d3ff59d08497109dc33"
+    },
+    {
+      "path": "evidence/m0_loader_strict/qemu.log",
+      "size": 301,
+      "sha256": "5737808a40322647e54ed215112479f00e5714e7eba0ae64aca930b15566f2a2"
+    },
+    {
+      "path": "evidence/m0_loader_strict/session.json",
+      "size": 1775,
+      "sha256": "35b1077134e668aaaba2c078d927148262bb45c566588c9b9082e747c64fdcc1"
+    },
+    {
+      "path": "evidence/m0_loader_strict/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/m0_stock_strict/command.json",
+      "size": 801,
+      "sha256": "56c7d8a93f3fcadbe2d42c68b7f1221c68a3d50c12a6e22d3119e8f63e1423fe"
+    },
+    {
+      "path": "evidence/m0_stock_strict/qemu.log",
+      "size": 89,
+      "sha256": "51aa7a0c0189a536e020418422fe6e160f513cd82da615701f1336627f51fae4"
+    },
+    {
+      "path": "evidence/m0_stock_strict/session.json",
+      "size": 1833,
+      "sha256": "8205ef505dd9bf28df468eb8687d7d710b942c8fc7252d340bf10552017cad6a"
+    },
+    {
+      "path": "evidence/m0_stock_strict/uart.log",
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
@@ -653,6 +758,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "evidence/mount_emulate.json",
+      "size": 282,
+      "sha256": "d11a61452bd18c15e5ec97dcf9ef0524aa9f0c439ac488c4010ba77088edc9f9"
+    },
+    {
       "path": "evidence/README.en.md",
       "size": 4718,
       "sha256": "7d3862f2d647d836f8cd8956a9c85fbd481859b00151c138f10ec4c5c14d42b8"
@@ -704,13 +814,13 @@
     },
     {
       "path": "README.en.md",
-      "size": 29676,
-      "sha256": "9650c34bc8b0f1e424d73a141c073ee9a9e7db863fafc4d5e7c2d1cca8652198"
+      "size": 30031,
+      "sha256": "a86a9749591c32277fb69b5764bcddc2cdd329c49f9d41bd3094b92dbf4b4efc"
     },
     {
       "path": "README.md",
-      "size": 28021,
-      "sha256": "182d22e7d1cfd3260572b7929b0b0422ccb79a123c82de0bc811b73121916e84"
+      "size": 29327,
+      "sha256": "7d45d90870669f063c3ec2f9b31004fa27b8c29a78c0c4d4db15e40e7f9c5f62"
     },
     {
       "path": "Run-D750.ps1",
@@ -768,6 +878,11 @@
       "sha256": "574db3f52a711b0b1b21dca7df2452a7871062597e9a6fdcd55344f988251946"
     },
     {
+      "path": "tools/build_loader.py",
+      "size": 5781,
+      "sha256": "79308dc800846b1a57f1f15716513627b31bc0efa428f7f1f9d1d3abadc5a3eb"
+    },
+    {
       "path": "tools/fwscan.py",
       "size": 12093,
       "sha256": "c87049cc70e269540e783cbe01994370e855778c95f24c77faf7071cb3e760a7"
@@ -793,6 +908,11 @@
       "sha256": "ec4875a80a271911c83088845e71d766d86635ec5821ac0d91e1f4e3aa647d9c"
     },
     {
+      "path": "tools/mount_emulate.py",
+      "size": 7118,
+      "sha256": "a493160d897dc5a9b0ccbeda91a0d744ba8b3330c680962ccf41c902dcad900c"
+    },
+    {
       "path": "tools/probe.py",
       "size": 9691,
       "sha256": "28a99ba7bbd92f9477ca6f70376b8cf5ffd9b603662919c13ee3f282f8d33ad9"
@@ -806,6 +926,11 @@
       "path": "tools/stub_trace.py",
       "size": 19062,
       "sha256": "e314b4f7d3e8a21681569fa57bab1ea4d08606f172ff12d49946ad18a6552bd1"
+    },
+    {
+      "path": "tools/test_loader.py",
+      "size": 6089,
+      "sha256": "13129f236e31f4fdaba61d6e7a637b9b4e82a4aa12107685090e91004f6a99cd"
     },
     {
       "path": "update_1107.zip",

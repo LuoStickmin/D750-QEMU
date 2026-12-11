@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased — 2026-12-12
+
+### 对齐 D850-QEMU 当前进展
+
+- D850 当前：M1 完成、`VA 0xC` alias 修掉、stock 到 stage-2 + 2 次 `svc #4`；
+  heap fixture 把 `init_kernel` 推到 `start_system`，当前阻塞是第二次
+  `0x400141A6 alloc(0x1FF0)` 的 allocator bin 遍历；assisted GUI 冷调用
+  已证明“没有 T-Kernel checkpoint 不写 framebuffer”；
+- D750 相应暂停 GUI 任务入口冷调，转向 **log/console + T-Kernel/allocator**；
+- 新增 `docs/d850-alignment.md` / `.en.md`：对照表、D750 log 命令名表
+  （`0x9132F600` 附近）和下一步顺序；
+- README/CHANGELOG 同步；本轮没有新的 GUI 像素或自然启动声明。
+
 ## Unreleased — 2026-11-25
 
 ### 方向调整
