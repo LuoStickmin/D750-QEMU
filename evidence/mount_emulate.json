@@ -1,0 +1,17 @@
+{
+  "open_handle": "0x42",
+  "read_rc": 0,
+  "close_rc": 0,
+  "entry_rc": 0,
+  "magic": "WLM1",
+  "camera_id": "0xd750",
+  "entry": "0x40",
+  "ops": [
+    "0x800",
+    "0x100",
+    "0x20"
+  ],
+  "ok": true,
+  "missing_open_rc": "0xffffffff",
+  "missing_ok": true
+}
