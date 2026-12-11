@@ -88,6 +88,7 @@ Nikon D750（EXPEED 4，`D750_0115`）写的最小验证原型：**一个 QEMU �
 | LCD 扫描输出/dump 管线 | ✅ 可配置帧缓冲 → PPM；测试卡验证通过；固件画面仍无 |
 | M2（串口）/ M3（补设备） | ⏳ UART 仍为 0 B；A-core host-assisted 也未访问 `0x80005010..14`/`0x440C4xxx`；下一步用 plugin/watchpoint 抓访问和 flag 写者 |
 | CORE.WLM mount（mock） | ✅ 真实 open/read/close 包装 + mock 调度：`0x800→0x100→0x20`，读入 D750 WLM1 并跳 entry；见 [docs/MOUNT-EMULATION.md](docs/MOUNT-EMULATION.md) |
+| Fenestra loader 固件 | ✅ `D750_0115.fenestra_loader.bin` 已构建/容器验证；M0 stock vs patched 一致；相机未测，见 [docs/LOADER-IMAGE.md](docs/LOADER-IMAGE.md) |
 | 完整相机 UI / ISP / CMOS / 存储 | ❌ 不在本原型范围 |
 
 **这意味着什么：** 如果你装的是 stock QEMU（例如 Windows 的

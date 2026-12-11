@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "/tmp/d750q/qemu-system-arm",
+    "-M",
+    "nikon-d750,boot-mode=entry,entry=0x9027d524,a1010-base=0x10018000,payload-base=0x90020000,strict=on",
+    "-cpu",
+    "cortex-a9",
+    "-m",
+    "128M",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-serial",
+    "file:/mnt/c/Users/23795/Documents/deepseek-harness/default-workspace/D750-QEMU-fix/evidence/m0_loader_strict/uart.log",
+    "-D",
+    "/mnt/c/Users/23795/Documents/deepseek-harness/default-workspace/D750-QEMU-fix/evidence/m0_loader_strict/qemu.log",
+    "-d",
+    "guest_errors",
+    "-no-reboot",
+    "-nic",
+    "none",
+    "-kernel",
+    "/mnt/c/Users/23795/Documents/deepseek-harness/default-workspace/D750-QEMU-fix/build/b1010_loader.bin"
+  ],
+  "entry": "0x9027d524",
+  "gdb": false
+}

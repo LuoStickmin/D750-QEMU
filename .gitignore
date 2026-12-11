@@ -13,3 +13,6 @@ tools/memtrace.so
 # 运行日志默认忽略，但 evidence/ 是提交用的证据，必须保留
 *.log
 !evidence/**/*.log
+build/
+dist/
+evidence/**/*.log

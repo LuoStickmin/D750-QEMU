@@ -1,0 +1,34 @@
+{
+  "direct_success": {
+    "r0": "0x0",
+    "ops": [
+      "0x800",
+      "0x100",
+      "0x20"
+    ],
+    "magic": "WLM1",
+    "cam": "0xd750",
+    "ok": true
+  },
+  "direct_missing": {
+    "r0": "0x0",
+    "ops": [
+      "0x800"
+    ],
+    "ok": true
+  },
+  "hook_success": {
+    "hit": true,
+    "r0": "0x0",
+    "r1": "0x0",
+    "error": null,
+    "ok": true
+  },
+  "hook_missing": {
+    "hit": true,
+    "r0": "0x0",
+    "r1": "0x0",
+    "error": null,
+    "ok": true
+  }
+}
