@@ -126,6 +126,13 @@ class RSPClient:
     def read_registers(self) -> dict[str, int]:
         return decode_registers(self.command("g").decode())
 
+    def write_register(self, regno: int, value: int) -> None:
+        """Write one 32-bit core register via the RSP ``P`` packet."""
+        reply = self.command(f"P{regno:x}={value:08x}")
+        if reply != b"OK":
+            raise RSPError(
+                f"register write r{regno} failed: {reply!r}")
+
     def read_memory(self, addr: int, length: int) -> bytes:
         out = bytearray()
         cur = addr

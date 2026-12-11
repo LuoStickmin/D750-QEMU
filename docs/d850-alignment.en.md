@@ -69,3 +69,22 @@ Pause "cold-calling GUI task entries"; follow D850's priority:
 - D850-QEMU `docs/status.md` (current status, 2026-12-12)
 - D750-QEMU `docs/gui-context.md` §8 (task-entry cold-call results)
 - D750-QEMU `evidence/gui-context/summary.json`
+
+## 6. First logdump cold call (2026-12-12)
+
+Statically located the `logdump` function:
+
+- Thumb entry `0x9002EE22`;
+- `ADR r1, 0x9002EFC8`, the `logdump: UserId:0x%x Save...` format string;
+- calls `0x900754D0` to format, then loops over log slots.
+
+Using GDB/RSP to set `r1=0x97FFE000` (zeroed struct, `[r1]=0x97FFD000`),
+`r2=0/1`, `r3=0` and calling it directly yields `halt-suspicious`, SP=0,
+LR=`0x9002EE26`, 0 UART, 0 MMIO. `logdump` needs a valid log object/global
+state; it is not a standalone log reader.
+
+`tools/probe.py` gained `write_register` (RSP `P` packet), the only code change
+this round. Next: find its caller/command parser and the real log buffer pointer
+instead of cold-calling with a zero struct.
+
+Evidence: [`evidence/log-command/summary.json`](../evidence/log-command/summary.json).

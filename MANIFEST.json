@@ -1,7 +1,7 @@
 {
   "product": "D750-QEMU",
   "description": "Nikon D750 research: QEMU 11.1.0 validation prototype, host tools, evidence",
-  "generated": "2026-12-12T07:44:36+08:00",
+  "generated": "2026-12-12T07:47:50+08:00",
   "qemu_version": "11.1.0",
   "binary": {
     "path": "binary/qemu-system-arm",
@@ -179,8 +179,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 20305,
-      "sha256": "c1fdbea84a1c787324da1d20ef2ef07bb9c41e7865c097f7ef736a8d93351c8f"
+      "size": 20560,
+      "sha256": "6889cafffd8051473328e23fc5c143127b26a83d48732020992484bf273ed81b"
     },
     {
       "path": "CONTRIBUTING.en.md",
@@ -249,13 +249,13 @@
     },
     {
       "path": "docs/d850-alignment.en.md",
-      "size": 3161,
-      "sha256": "05e2eeac1f8b428be20af7d249f13823d42eb97b9c3c8b6e3c394255485c2e30"
+      "size": 3969,
+      "sha256": "77deded06c404234941b2b1d87c89f28e488505e4d0af49efd5287b8f6bb71de"
     },
     {
       "path": "docs/d850-alignment.md",
-      "size": 3168,
-      "sha256": "83a73c15ca7bff5fb6c4c5c8c8cb9f582aaf277c45fe1b468d4dde30ca12c348"
+      "size": 3990,
+      "sha256": "d80e25cd5f1948b59331aea514917083e22a558ef4d63c313d04c7153dd710f1"
     },
     {
       "path": "docs/findings.en.md",
@@ -486,6 +486,21 @@
       "path": "evidence/loader_test.json",
       "size": 514,
       "sha256": "a65c04e53ad828c7bb67f4f6c723c4e4c5276a046989ad597a73d8ae6d2f716f"
+    },
+    {
+      "path": "evidence/log-command/logdump-qemu.log",
+      "size": 174,
+      "sha256": "84b8d09a7ef2ec90ca90561a4c8b25486bcc62c4dd2ff647ac1a6aab0f7ee202"
+    },
+    {
+      "path": "evidence/log-command/logdump-uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/log-command/summary.json",
+      "size": 1053,
+      "sha256": "aae3ad8cee161ab28ad3c181a88829b11f574c61d6b0ab61386790db616d0ac9"
     },
     {
       "path": "evidence/m0/command.json",
@@ -814,13 +829,13 @@
     },
     {
       "path": "README.en.md",
-      "size": 30031,
-      "sha256": "a86a9749591c32277fb69b5764bcddc2cdd329c49f9d41bd3094b92dbf4b4efc"
+      "size": 30136,
+      "sha256": "e9dd2dad3698ae8beefe735c8630688ffe5e99dd6073d857f3f56b6a526909cb"
     },
     {
       "path": "README.md",
-      "size": 29327,
-      "sha256": "7d45d90870669f063c3ec2f9b31004fa27b8c29a78c0c4d4db15e40e7f9c5f62"
+      "size": 29429,
+      "sha256": "c6446517fe6126de90b13871fdaf096c5dc0b8ee1b84bbd102c03da3c141bb6b"
     },
     {
       "path": "Run-D750.ps1",
@@ -914,8 +929,8 @@
     },
     {
       "path": "tools/probe.py",
-      "size": 9691,
-      "sha256": "28a99ba7bbd92f9477ca6f70376b8cf5ffd9b603662919c13ee3f282f8d33ad9"
+      "size": 9998,
+      "sha256": "bebef733b7c6a9ec42e8ed0f48f3a950f7b6ba8c9e715f273af22f6caac2e5fb"
     },
     {
       "path": "tools/run.py",

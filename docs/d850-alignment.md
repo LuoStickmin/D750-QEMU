@@ -67,3 +67,21 @@ logfsave/logtime`；`logdump: UserId:0x%x ...` 在 `0x9002EFC9`。
 - D850-QEMU `docs/status.md`（2026-12-12 当前状态）
 - D750-QEMU `docs/gui-context.md` §8（任务入口冷调用结果）
 - D750-QEMU `evidence/gui-context/summary.json`
+
+## 6. 首轮 logdump 冷调用（2026-12-12）
+
+静态定位到 `logdump` 函数：
+
+- Thumb 入口 `0x9002EE22`；
+- `ADR r1, 0x9002EFC8`，即 `logdump: UserId:0x%x Save...` 格式串；
+- 先调 `0x900754D0` 格式化，再循环处理 log slot。
+
+用 GDB/RSP 设置 `r1=0x97FFE000`（零结构，`[r1]=0x97FFD000`）、`r2=0/1`、
+`r3=0` 后直接调用：`halt-suspicious`，SP=0，LR=`0x9002EE26`，0 UART、
+0 MMIO。说明 `logdump` 需要有效 log 对象/全局状态，不是独立日志读取器。
+
+`tools/probe.py` 增加了 `write_register`（RSP `P` 包），这是本轮唯一代码改动。
+下一步：找 `logdump` 的调用者/命令解析器和真实 log buffer 指针，而不是继续
+用零结构冷调。
+
+证据：[`evidence/log-command/summary.json`](../evidence/log-command/summary.json)。

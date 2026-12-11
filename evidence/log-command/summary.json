@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "target": "D750 logdump cold call",
+  "function": {
+    "entry": "0x9002EE22",
+    "thumb": true,
+    "format_string": "0x9002EFC8",
+    "format": "logdump: UserId:0x%x Save... (truncated)",
+    "notes": "Thumb function with ADR r1, 0x9002EFC8; calls 0x900754D0 to format; loops over log slots."
+  },
+  "call": {
+    "payload": "b1010_stock.bin @ 0x90020000",
+    "context": {
+      "r1": "0x97FFE000 (zeroed struct; [r1]=0x97FFD000)",
+      "r2": "0",
+      "r3": "0",
+      "stack": "0x97FFFF00"
+    },
+    "result": "halt-suspicious at 0xFF0",
+    "sp": "0x00000000",
+    "lr": "0x9002EE26",
+    "uart_bytes": 0,
+    "mmio_events": 0,
+    "qemu_log": "d750-halt: pc=0x00000ff0 r0=0 r1=0x00e0ff97 sp=0 lr=0x9002ee26 return_ok=false"
+  },
+  "conclusion": "logdump is not a standalone log reader: it expects a valid log object/global state. The cold call loses SP after a service/indirect branch. Next: find its caller/command parser and the real log buffer pointer; the command-name table at 0x9132F600 remains the lead."
+}
