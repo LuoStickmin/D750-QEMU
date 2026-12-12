@@ -1,0 +1,76 @@
+{
+  "stock_sha256": "faada7fe2bcc90fef8877fae37965ee836f867b08f5736c67c5266b1f82937fd",
+  "patched_sha256": "bd8031689879a1c0b1a3dd47ef8ec2104696ac607ec524fdb54e8b6a8c411580",
+  "diff_ranges": [
+    {
+      "start": "0x89ac8",
+      "end": "0x89acc",
+      "len": 4
+    },
+    {
+      "start": "0x3075ec",
+      "end": "0x3075f8",
+      "len": 12
+    },
+    {
+      "start": "0x3075f9",
+      "end": "0x307604",
+      "len": 11
+    },
+    {
+      "start": "0x307605",
+      "end": "0x30760a",
+      "len": 5
+    },
+    {
+      "start": "0x30760b",
+      "end": "0x30762c",
+      "len": 33
+    },
+    {
+      "start": "0x30762d",
+      "end": "0x30762e",
+      "len": 1
+    },
+    {
+      "start": "0x30762f",
+      "end": "0x30763c",
+      "len": 13
+    },
+    {
+      "start": "0x30763d",
+      "end": "0x307640",
+      "len": 3
+    },
+    {
+      "start": "0x30765c",
+      "end": "0x307672",
+      "len": 22
+    },
+    {
+      "start": "0x307674",
+      "end": "0x307688",
+      "len": 20
+    }
+  ],
+  "cold_logdump": {
+    "stock": {
+      "pc": "0x9002ee36",
+      "sp": "0x97fffe58",
+      "lr": "0xff0",
+      "r0": "0x100a15a0",
+      "instructions": 9,
+      "error": "UcError: Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    "patched": {
+      "pc": "0x9002ee36",
+      "sp": "0x97fffe58",
+      "lr": "0xff0",
+      "r0": "0x100a15a0",
+      "instructions": 9,
+      "error": "UcError: Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    "same": true
+  },
+  "ok": true
+}
