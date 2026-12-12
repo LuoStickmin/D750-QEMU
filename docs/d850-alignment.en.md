@@ -57,11 +57,17 @@ Pause "cold-calling GUI task entries"; follow D850's priority:
    Only call original rendering again after a T-Kernel task/menu checkpoint is
    available; stop treating `TFTSERV/TFTBACK/APPMENU` as standalone screen entries.
 
-## 4. Acceptance
+## 4. Acceptance (currently not met)
 
-- First milestone: `logdump`/`logdirect` path runs and yields readable original logs;
-- Second milestone: T-Kernel init/allocator reaches an explainable next allocation;
+- ❌ First milestone: the `logdump`/`logdirect` path has **not** run successfully
+  and has produced **no readable original log**; there is only the `logdump`
+  function location and one failed zero-struct cold call;
+- ❌ Second milestone: T-Kernel init/allocator is not located / has not reached
+  the next allocation;
 - GUI is not the current acceptance item; no T-Kernel context, no GUI claim.
+
+> Do not turn "located the logdump address" into "first milestone complete".
+> A readable log, log-file path and output endpoint do not exist yet.
 
 ## 5. References
 

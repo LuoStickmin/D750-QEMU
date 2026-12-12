@@ -6,7 +6,7 @@
 >
 > | 日期 | 进展 |
 > | --- | --- |
-> | 2026-12-12 | **对齐 D850-QEMU 当前进展**：D850 已到 T-Kernel stage-2/heap fixture/allocator 阻塞，assisted GUI 冷调用已证明“没有 T-Kernel checkpoint 不画屏”；D750 暂停 GUI 冷调任务入口，转向 **log/console + T-Kernel/allocator**。已定位 `logdump`（`0x9002EE22`）并做首轮冷调用：需要真实 log 对象，零结构会丢 SP。见 [docs/d850-alignment.md](docs/d850-alignment.md) |
+> | 2026-12-12 | **对齐 D850-QEMU 当前进展**：D850 已到 T-Kernel stage-2/heap fixture/allocator 阻塞，assisted GUI 冷调用已证明“没有 T-Kernel checkpoint 不画屏”；D750 暂停 GUI 冷调任务入口，转向 **log/console + T-Kernel/allocator**。已定位 `logdump`（`0x9002EE22`）并做首轮冷调用，但**第一里程碑未达成**：零结构丢 SP，没有可读原厂日志。见 [docs/d850-alignment.md](docs/d850-alignment.md) |
 > | 2026-11-25 | **方向调整：参考 z30-qemu，暂停自然启动，转向“提供上下文启动 GUI”**：找到 TFTSERV/TFTBACK/HDMSERV/APPMENU 任务入口，并 dump 8 MiB flash 上下文；直接调用显示 TFTSERV 干净返回、TFTBACK/APPMENU/HDMSERV 丢 SP——说明下一步需要 T-Kernel 任务/全局上下文，而不是更多 Display MMIO 猜测。见 [docs/gui-context.md](docs/gui-context.md) |
 > | 2026-11-24 | **A-core 启动链推进**：修正布局为 `0x90020000`/reset `0x9027D524`，补 `0xB8000000` IRAM 与 A2/A120/A161/A300 stubs；真实 reset → MMU 页表 → `0x1000E200` 下一阶段镜像 → `svc #5`/A300 服务循环。仍无 console/GUI，详见 [docs/acore-boot.md](docs/acore-boot.md) |
 > | 2026-11-23 | **M-core 实跑 + v0.2.9 准备**：新增 `nikon-d750-mcore`（Cortex-M4），确认 a1010 是 BE8 Firmware A；从 reset `0xC20D` 跑到 `0x440CE000` 引脚/时钟块，`STIR=0x8F` 后停在 `0xC04A` 的 idle，**0 异常、0 UART**。见 [docs/mcore.md](docs/mcore.md) |

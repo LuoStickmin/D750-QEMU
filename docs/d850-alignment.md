@@ -55,11 +55,15 @@ logfsave/logtime`；`logdump: UserId:0x%x ...` 在 `0x9002EFC9`。
    只有在拿到 T-Kernel 任务/菜单 checkpoint 后，才重新调用原厂绘制；
    不再把 `TFTSERV/TFTBACK/APPMENU` 当独立画屏入口。
 
-## 4. 验收
+## 4. 验收（当前均未达成）
 
-- 第一里程碑：`logdump`/`logdirect` 路径执行，产生可读原厂日志；
-- 第二里程碑：T-Kernel init/allocator 走到可解释的下一次分配；
+- ❌ 第一里程碑：`logdump`/`logdirect` 路径尚未执行成功，**没有产生可读原厂日志**；
+  目前只有 `logdump` 函数定位和一次失败的零结构冷调用；
+- ❌ 第二里程碑：T-Kernel init/allocator 尚未定位/走到下一次分配；
 - GUI 仍不是当前验收项；没有 T-Kernel 上下文就不宣称 GUI。
+
+> 不要把“定位到 logdump 地址”写成“第一里程碑完成”。实际可读日志、日志文件
+> 路径和输出端都还不存在。
 
 ## 5. 参考
 

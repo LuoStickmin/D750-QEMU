@@ -1,7 +1,7 @@
 {
   "product": "D750-QEMU",
   "description": "Nikon D750 research: QEMU 11.1.0 validation prototype, host tools, evidence",
-  "generated": "2026-12-12T07:47:50+08:00",
+  "generated": "2026-12-12T10:14:51+08:00",
   "qemu_version": "11.1.0",
   "binary": {
     "path": "binary/qemu-system-arm",
@@ -109,13 +109,13 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "size": 536,
-      "sha256": "1f3666198a9d91f395e9c1183ee34fd2eb956a67b1fc023132de06f8832dd4b5"
+      "size": 662,
+      "sha256": "ddf5258aca94e5ebed3c4d7228faeef6e4acd2cafb4878c7feb0eaf38fa7716b"
     },
     {
       "path": ".gitignore",
-      "size": 335,
-      "sha256": "e94fb52195a639a7ddd3f188fae939c7c3cec025ebac5c1df40310aeb70cacaa"
+      "size": 305,
+      "sha256": "d71cdade47652a170a5427d7add17e8fe31a7a16d17a430bd502d9b21b401a33"
     },
     {
       "path": "analysis/d750-0115.json",
@@ -173,14 +173,9 @@
       "sha256": "bb680f60cfcc438e4165cf2fe95c60bb2cfcfcea2259c59906f0962d6ffdb290"
     },
     {
-      "path": "build/b1010_loader.bin",
-      "size": 20324448,
-      "sha256": "bd8031689879a1c0b1a3dd47ef8ec2104696ac607ec524fdb54e8b6a8c411580"
-    },
-    {
       "path": "CHANGELOG.md",
-      "size": 20560,
-      "sha256": "6889cafffd8051473328e23fc5c143127b26a83d48732020992484bf273ed81b"
+      "size": 20621,
+      "sha256": "c44988143650250d9092ae18a08e31ead67abfe783fdff56b6488c3d78d1e527"
     },
     {
       "path": "CONTRIBUTING.en.md",
@@ -191,31 +186,6 @@
       "path": "CONTRIBUTING.md",
       "size": 4640,
       "sha256": "d0d9fe8f3141c450fc2d7cbd472db86255d7680416b4709ae5d96280b789c0e1"
-    },
-    {
-      "path": "dist/D750_FENESTRA_LOADER/CORE.WLM",
-      "size": 68,
-      "sha256": "0f97981cf45ac35391a39c1adf52b08b113ad1c144693834be9dda753e908f5f"
-    },
-    {
-      "path": "dist/D750_FENESTRA_LOADER/D750_0115.fenestra_loader.bin",
-      "size": 21552187,
-      "sha256": "574a90e2fd6196a37b892d276e959fcc22cf00b2ac33289f7189e08c3c16f672"
-    },
-    {
-      "path": "dist/D750_FENESTRA_LOADER/README.txt",
-      "size": 851,
-      "sha256": "bddddad1f19dc3efa3a5b7e01526181ccde4224f791960231abd8135e94f5369"
-    },
-    {
-      "path": "dist/D750_FENESTRA_LOADER.zip",
-      "size": 21498035,
-      "sha256": "6a29637b6349c4dc5e59ebfc4c5ffd041aaf3c60b659de7db8ac12e3facdcef1"
-    },
-    {
-      "path": "dist/SHA256SUMS.txt",
-      "size": 263,
-      "sha256": "300849577394d5e827a90aad56146be3f9d4762049298936410aa86c142858f7"
     },
     {
       "path": "docs/acore-boot.en.md",
@@ -249,13 +219,13 @@
     },
     {
       "path": "docs/d850-alignment.en.md",
-      "size": 3969,
-      "sha256": "77deded06c404234941b2b1d87c89f28e488505e4d0af49efd5287b8f6bb71de"
+      "size": 4289,
+      "sha256": "98ffe1cc4237ed81f2e4a4de8c3b843af10126c5992421ee0fbc61ab3169bc6d"
     },
     {
       "path": "docs/d850-alignment.md",
-      "size": 3990,
-      "sha256": "d80e25cd5f1948b59331aea514917083e22a558ef4d63c313d04c7153dd710f1"
+      "size": 4273,
+      "sha256": "2a4bd848ee06ec181ab39659401df5b4ed5dc60d2a674e156971fab002db7008"
     },
     {
       "path": "docs/findings.en.md",
@@ -331,6 +301,11 @@
       "path": "docs/MOUNT-EMULATION.md",
       "size": 2051,
       "sha256": "47bc5d15714f68d3162aa245aba3dc14c952caa5336fa01a4017752b319ce30d"
+    },
+    {
+      "path": "docs/PATCH-IMPACT.md",
+      "size": 2617,
+      "sha256": "aa4ea66b08991d7fd04ef841f922c52f36907870ebd6f84b5cca58ae14c6de86"
     },
     {
       "path": "docs/validation.en.md",
@@ -738,6 +713,86 @@
       "sha256": "e5f39e6c505f612ecfbe6a9a3ca5e7c598c9b6494fb2754366b9bc9deb24def2"
     },
     {
+      "path": "evidence/m1_loader/command.json",
+      "size": 860,
+      "sha256": "2e9025883eac189dc9904a0fce6f7a0ce65f7a5da2cf955ebc8ee9133a095f17"
+    },
+    {
+      "path": "evidence/m1_loader/qemu.log",
+      "size": 29,
+      "sha256": "0caf465ca12c9ba5217512186af029025717ad20a9e1b8cc75a153a738ebdbfe"
+    },
+    {
+      "path": "evidence/m1_loader/session.json",
+      "size": 2324,
+      "sha256": "6dc08a1136ffa9320b9dc0fb8a3020153cd03d8ea60c815712082ab7f24cafaa"
+    },
+    {
+      "path": "evidence/m1_loader/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/m1_loader_strict/command.json",
+      "size": 884,
+      "sha256": "5b0fd2bf80f47a9b039e4321b1dc3187280f2fe4f133792e3f045145e7c8df2d"
+    },
+    {
+      "path": "evidence/m1_loader_strict/qemu.log",
+      "size": 29,
+      "sha256": "0caf465ca12c9ba5217512186af029025717ad20a9e1b8cc75a153a738ebdbfe"
+    },
+    {
+      "path": "evidence/m1_loader_strict/session.json",
+      "size": 2356,
+      "sha256": "f4bb25566ff3aef2b1c6a66315f30b424a57e12c6c770563123cd9fee54a03ae"
+    },
+    {
+      "path": "evidence/m1_loader_strict/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/m1_stock/command.json",
+      "size": 878,
+      "sha256": "0a21c73e532f2bbb6a907db43f6f5998c04011bb9441bc5b43989476136b6164"
+    },
+    {
+      "path": "evidence/m1_stock/qemu.log",
+      "size": 29,
+      "sha256": "0caf465ca12c9ba5217512186af029025717ad20a9e1b8cc75a153a738ebdbfe"
+    },
+    {
+      "path": "evidence/m1_stock/session.json",
+      "size": 2382,
+      "sha256": "70dd65517c80f22744d52b6c07b16b449fa5f8a2b9f205b9e80a75f23ec86010"
+    },
+    {
+      "path": "evidence/m1_stock/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/m1_stock_strict/command.json",
+      "size": 902,
+      "sha256": "7f739830e5bff46fbe8daca99c722ffc5e46ef2512d489057376e6d2aa2256bc"
+    },
+    {
+      "path": "evidence/m1_stock_strict/qemu.log",
+      "size": 29,
+      "sha256": "0caf465ca12c9ba5217512186af029025717ad20a9e1b8cc75a153a738ebdbfe"
+    },
+    {
+      "path": "evidence/m1_stock_strict/session.json",
+      "size": 2414,
+      "sha256": "1ef32dec099ac889bdb094be81f4efec3628f3ed2c622ad60be84df68b198cf2"
+    },
+    {
+      "path": "evidence/m1_stock_strict/uart.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
       "path": "evidence/mcore/boot.qemu.log",
       "size": 787,
       "sha256": "36dc74e749164805b1032c57bf62d93762f393692499b7e4394c0fb931c7062f"
@@ -776,6 +831,11 @@
       "path": "evidence/mount_emulate.json",
       "size": 282,
       "sha256": "d11a61452bd18c15e5ec97dcf9ef0524aa9f0c439ac488c4010ba77088edc9f9"
+    },
+    {
+      "path": "evidence/patch-impact/summary.json",
+      "size": 1568,
+      "sha256": "54b0a38fab81beebf56b22bc4216f9cc2d539d55ed2ca95fee0f1d6df9d88eeb"
     },
     {
       "path": "evidence/README.en.md",
@@ -829,13 +889,13 @@
     },
     {
       "path": "README.en.md",
-      "size": 30136,
-      "sha256": "e9dd2dad3698ae8beefe735c8630688ffe5e99dd6073d857f3f56b6a526909cb"
+      "size": 30184,
+      "sha256": "a9a351bd326ebcccf9f9abd4c737518376247bca9212849aeb972172c94064f7"
     },
     {
       "path": "README.md",
-      "size": 29429,
-      "sha256": "c6446517fe6126de90b13871fdaf096c5dc0b8ee1b84bbd102c03da3c141bb6b"
+      "size": 29604,
+      "sha256": "dfc755ad6dff63bce49a32e366761e2a1f1a846ecaa7dea96a080a93166ab87c"
     },
     {
       "path": "Run-D750.ps1",
@@ -898,6 +958,11 @@
       "sha256": "79308dc800846b1a57f1f15716513627b31bc0efa428f7f1f9d1d3abadc5a3eb"
     },
     {
+      "path": "tools/check_patch_impact.py",
+      "size": 3736,
+      "sha256": "e4d52b6b70bd306283877c540094774d8da95f636699e031135f21bdb41dfb37"
+    },
+    {
       "path": "tools/fwscan.py",
       "size": 12093,
       "sha256": "c87049cc70e269540e783cbe01994370e855778c95f24c77faf7071cb3e760a7"
@@ -909,18 +974,13 @@
     },
     {
       "path": "tools/manifest.py",
-      "size": 5213,
-      "sha256": "1af4ae63a1f95083522b6c5a0df1e8ed33e3cafacc7ce48e051664478e5db2b3"
+      "size": 5284,
+      "sha256": "6895fa781766b8c13b9927a017f467af2f14aa74ca3501f59eb130218d72c37b"
     },
     {
       "path": "tools/memtrace.c",
       "size": 4028,
       "sha256": "dc652962a4468b59d9838385bd8a43ed5f384ef66e1dafa8b9e03cb949b57666"
-    },
-    {
-      "path": "tools/memtrace.so",
-      "size": 16736,
-      "sha256": "ec4875a80a271911c83088845e71d766d86635ec5821ac0d91e1f4e3aa647d9c"
     },
     {
       "path": "tools/mount_emulate.py",

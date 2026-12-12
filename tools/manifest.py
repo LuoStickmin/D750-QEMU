@@ -20,8 +20,10 @@ import sys
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parent.parent
-EXCLUDE_DIRS = {".git", ".build", ".local", "runs", ".test-tmp", "__pycache__"}
-EXCLUDE_FILES = {"SHA256SUMS", "MANIFEST.json", "binary/qemu-system-arm"}
+EXCLUDE_DIRS = {".git", ".build", "build", "dist", ".local", "runs",
+                ".test-tmp", "__pycache__"}
+EXCLUDE_FILES = {"SHA256SUMS", "MANIFEST.json", "binary/qemu-system-arm",
+                 "tools/memtrace.so"}
 
 
 def sha256_file(path: Path) -> str:

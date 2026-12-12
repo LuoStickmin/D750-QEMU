@@ -13,7 +13,8 @@
   （`0x9132F600` 附近）和下一步顺序；
 - 首轮 `logdump` 冷调用：定位 Thumb 函数 `0x9002EE22`（ADR 到
   `0x9002EFC8`），用零 log 结构调用后 halt-suspicious、SP=0、0 UART/MMIO；
-  证明它需要真实 log 对象/全局状态；`tools/probe.py` 增加 `write_register`；
+  证明它需要真实 log 对象/全局状态；**第一里程碑未达成，没有可读原厂日志**；
+  `tools/probe.py` 增加 `write_register`；
 - README/CHANGELOG 同步；本轮没有新的 GUI 像素或自然启动声明。
 
 ## Unreleased — 2026-11-25
